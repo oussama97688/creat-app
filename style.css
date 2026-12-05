@@ -7,10 +7,8 @@
 
 :root {
   --red: #ff3045;
-  --dark-red: #b91029;
   --bg: #10080b;
   --panel: #1d1015;
-  --panel2: #29151c;
   --white: #fff;
   --muted: #bbaeb2;
   --border: #51232e;
@@ -56,7 +54,7 @@ a { text-decoration: none; }
   white-space: nowrap;
 }
 
-.logo span, footer .logo span { color: var(--red); }
+.logo span { color: var(--red); }
 
 .header nav {
   display: flex;
@@ -162,7 +160,6 @@ a { text-decoration: none; }
 }
 
 .hero-stats div { display: flex; flex-direction: column; }
-
 .hero-stats strong { color: var(--red); font-size: 23px; }
 .hero-stats small { color: var(--muted); font-size: 12px; }
 
@@ -201,7 +198,6 @@ a { text-decoration: none; }
 }
 
 .phone-logo { font-size: 65px; color: var(--red); }
-
 .phone h2 { font-size: 24px; line-height: 1.3; }
 .phone h2 span { color: var(--red); }
 .phone p { color: #c7aeb4; font-size: 12px; margin-top: 20px; }
@@ -277,7 +273,8 @@ a { text-decoration: none; }
 
 .service-image {
   width: 100%;
-  height: 185px;
+  height: 210px;
+  position: relative;
   overflow: hidden;
   background: #29151c;
 }
@@ -286,11 +283,24 @@ a { text-decoration: none; }
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   display: block;
-  transition: transform .4s;
+  transition: transform .5s;
 }
 
 .service-card:hover .service-image img { transform: scale(1.08); }
+
+.photo-label {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  padding: 7px 12px;
+  color: white;
+  background: #b91029dd;
+  border-radius: 7px;
+  font-size: 10px;
+  font-weight: 900;
+}
 
 .service-info { padding: 18px; text-align: center; }
 
@@ -371,7 +381,6 @@ a { text-decoration: none; }
 }
 
 .portfolio-card > div { padding: 18px; }
-
 .portfolio-card span { color: #ff6574; font-size: 11px; }
 .portfolio-card h3 { margin: 5px 0; }
 .portfolio-card p { color: var(--muted); font-size: 12px; }
@@ -414,9 +423,7 @@ a { text-decoration: none; }
 }
 
 .result strong { color: #ff6878; font-size: 24px; }
-
 .note { color: #b9a8ad; font-size: 12px; margin-bottom: 15px; }
-
 .calculator .btn { display: block; text-align: center; }
 
 .process-grid {
