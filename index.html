@@ -2,135 +2,341 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#13090c">
-<title>OUSSAMA CREAT</title>
-<link rel="stylesheet" href="style.css">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10080b">
+  <title>OUSSAMA CREAT PRO</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header>
-  <a class="logo" href="#">OUSSAMA <span>CREAT</span></a>
-  <a class="top-btn" href="#order">اطلب الآن</a>
+<div class="top-line"></div>
+
+<header class="header">
+  <a href="#home" class="logo">OUSSAMA <span>CREAT</span></a>
+
+  <nav>
+    <a href="#home" data-t="home">الرئيسية</a>
+    <a href="#services" data-t="services">الخدمات</a>
+    <a href="#portfolio" data-t="portfolio">أعمالنا</a>
+    <a href="#calculator" data-t="calculator">الأثمنة</a>
+    <a href="#contact" data-t="contact">اتصل بنا</a>
+  </nav>
+
+  <select id="language">
+    <option value="ar">العربية</option>
+    <option value="fr">Français</option>
+    <option value="en">English</option>
+  </select>
 </header>
 
-<section class="hero">
-  <div class="tag">🔥 DIGITAL CREATION STUDIO</div>
-  <h1>فكرتك تستاهل<br>تولي <span>تطبيق!</span></h1>
-  <p>نصايبو ليك تطبيقات ومواقع احترافية حسب اختيارك وبأثمنة مناسبة.</p>
-  <a class="main-btn" href="#services">اكتشف خدماتنا 🚀</a>
-  <div class="phone">📞 0779583670</div>
-</section>
+<main>
 
-<section id="services">
-  <div class="heading">
-    <h2>خدماتنا وأثمنتنا</h2>
-    <p>اختار الخدمة المناسبة ليك</p>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="tag">🔥 DIGITAL CREATION STUDIO</span>
+    <h1 data-t="heroTitle">فكرتك تستاهل<br>تولي <span>تطبيق!</span></h1>
+    <p data-t="heroDesc">نصايبو ليك تطبيقات ومواقع احترافية حسب اختيارك وبأثمنة مناسبة.</p>
+
+    <div class="hero-buttons">
+      <a href="#services" class="btn primary" data-t="discover">اكتشف خدماتنا</a>
+      <a href="#contact" class="btn secondary" data-t="contactUs">تواصل معنا</a>
+    </div>
+
+    <div class="hero-stats">
+      <div><strong>04</strong><small data-t="differentServices">خدمات مختلفة</small></div>
+      <div><strong>3</strong><small data-t="languages">لغات</small></div>
+      <div><strong>24/7</strong><small data-t="support">التواصل</small></div>
+    </div>
   </div>
 
-  <div class="services">
-
-    <div class="card">
-      <div class="emoji">📱</div>
-      <h3>تطبيق الهاتف</h3>
-      <p>تصميم تطبيق حسب فكرتك واحتياجاتك.</p>
-      <div class="price">50 DH</div>
-      <button onclick="chooseService('تطبيق الهاتف',50)">اختار الخدمة</button>
+  <div class="hero-visual">
+    <div class="orbit orbit1"></div>
+    <div class="orbit orbit2"></div>
+    <div class="phone">
+      <div class="camera"></div>
+      <div class="phone-logo">⌘</div>
+      <h2>OUSSAMA<br><span>CREAT</span></h2>
+      <p>YOUR IDEA<br>OUR CREATION</p>
     </div>
-
-    <div class="card">
-      <div class="emoji">🌐</div>
-      <h3>المواقع الإلكترونية</h3>
-      <p>مواقع شخصية وتجارية واحترافية.</p>
-      <div class="price">35 DH</div>
-      <button onclick="chooseService('المواقع الإلكترونية',35)">اختار الخدمة</button>
-    </div>
-
-    <div class="card">
-      <div class="emoji">🎮</div>
-      <h3>تطبيق الألعاب</h3>
-      <p>تصميم وبرمجة مشاريع الألعاب.</p>
-      <div class="price">100 DH</div>
-      <button onclick="chooseService('تطبيق الألعاب',100)">اختار الخدمة</button>
-    </div>
-
-    <div class="card">
-      <div class="emoji">🛒</div>
-      <h3>تطبيق المتاجر</h3>
-      <p>متجر إلكتروني خاص بمنتجاتك.</p>
-      <div class="price">90 DH</div>
-      <button onclick="chooseService('تطبيق المتاجر',90)">اختار الخدمة</button>
-    </div>
-
+    <div class="float f1">💻</div>
+    <div class="float f2">📱</div>
+    <div class="float f3">🎮</div>
   </div>
 </section>
 
-<section class="order-section" id="order">
+<section class="section services" id="services">
   <div class="heading">
-    <h2>اطلب مشروعك ❤️</h2>
-    <p>عمر المعلومات وصيفط الطلب ديالك</p>
+    <span class="mini-title">OUR SERVICES</span>
+    <h2 data-t="ourServices">خدماتنا وأثمنتنا</h2>
+    <p data-t="chooseService">اختار الخدمة المناسبة ليك</p>
+  </div>
+
+  <div class="service-grid">
+
+    <article class="service-card">
+      <div class="service-image">
+        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9d?w=800&auto=format&fit=crop" alt="تصميم تطبيق هاتف">
+      </div>
+      <div class="service-info">
+        <span class="category">MOBILE APP</span>
+        <h3 data-t="mobile">تطبيق الهاتف</h3>
+        <p data-t="mobileDesc">تصميم تطبيق احترافي حسب فكرتك.</p>
+        <div class="price">50 <small>DH</small></div>
+        <button onclick="chooseService('mobile')" data-t="select">اختار الخدمة</button>
+      </div>
+    </article>
+
+    <article class="service-card">
+      <div class="service-image">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop" alt="تصميم موقع إلكتروني">
+      </div>
+      <div class="service-info">
+        <span class="category">WEB DESIGN</span>
+        <h3 data-t="website">المواقع الإلكترونية</h3>
+        <p data-t="websiteDesc">مواقع شخصية وتجارية احترافية.</p>
+        <div class="price">35 <small>DH</small></div>
+        <button onclick="chooseService('website')" data-t="select">اختار الخدمة</button>
+      </div>
+    </article>
+
+    <article class="service-card">
+      <div class="service-image">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&auto=format&fit=crop" alt="تصميم الألعاب">
+      </div>
+      <div class="service-info">
+        <span class="category">GAME DEVELOPMENT</span>
+        <h3 data-t="game">تطبيق الألعاب</h3>
+        <p data-t="gameDesc">مشاريع وتطبيقات خاصة بالألعاب.</p>
+        <div class="price">100 <small>DH</small></div>
+        <button onclick="chooseService('game')" data-t="select">اختار الخدمة</button>
+      </div>
+    </article>
+
+    <article class="service-card">
+      <div class="service-image">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&auto=format&fit=crop" alt="تصميم متجر إلكتروني">
+      </div>
+      <div class="service-info">
+        <span class="category">ONLINE STORE</span>
+        <h3 data-t="store">تطبيق المتاجر</h3>
+        <p data-t="storeDesc">متجر إلكتروني لمنتجاتك وخدماتك.</p>
+        <div class="price">90 <small>DH</small></div>
+        <button onclick="chooseService('store')" data-t="select">اختار الخدمة</button>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="offer">
+  <div>
+    <span class="mini-title">SPECIAL OFFER</span>
+    <h2 data-t="offerTitle">عندك فكرة؟ بدا مشروعك اليوم!</h2>
+    <p data-t="offerDesc">خدمات رقمية بأثمنة مناسبة وواضحة.</p>
+  </div>
+  <a href="#calculator" class="btn primary" data-t="calculate">احسب الثمن</a>
+</section>
+
+<section class="section portfolio" id="portfolio">
+  <div class="heading">
+    <span class="mini-title">OUR PORTFOLIO</span>
+    <h2 data-t="ourWork">نماذج من الأعمال</h2>
+    <p data-t="portfolioDesc">أمثلة بصرية لأنواع المشاريع التي يمكن إنجازها.</p>
+  </div>
+
+  <div class="portfolio-grid">
+    <article class="portfolio-card">
+      <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&auto=format&fit=crop" alt="متجر إلكتروني">
+      <div>
+        <span>01 / E-COMMERCE</span>
+        <h3 data-t="portfolio1">متجر إلكتروني</h3>
+        <p data-t="portfolio1Desc">منتجات وتصميم وتسوق.</p>
+      </div>
+    </article>
+
+    <article class="portfolio-card">
+      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&auto=format&fit=crop" alt="منصة تعليمية">
+      <div>
+        <span>02 / EDUCATION</span>
+        <h3 data-t="portfolio2">منصة تعليمية</h3>
+        <p data-t="portfolio2Desc">دروس وتعلم إلكتروني.</p>
+      </div>
+    </article>
+
+    <article class="portfolio-card">
+      <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&auto=format&fit=crop" alt="مشروع ألعاب">
+      <div>
+        <span>03 / GAMING</span>
+        <h3 data-t="portfolio3">مشروع ألعاب</h3>
+        <p data-t="portfolio3Desc">تصميم ألعاب وواجهات.</p>
+      </div>
+    </article>
+  </div>
+  <p class="disclaimer" data-t="demoNote">هذه صور توضيحية للخدمات وليست بالضرورة مشاريع منفذة من طرفنا.</p>
+</section>
+
+<section class="section calculator-section" id="calculator">
+  <div class="heading">
+    <span class="mini-title">PRICE CALCULATOR</span>
+    <h2 data-t="priceTitle">حاسبة الأثمنة</h2>
+    <p data-t="priceDesc">اختار الخدمة وشوف الثمن ديالها مباشرة.</p>
+  </div>
+
+  <div class="calculator">
+    <label for="calcService" data-t="serviceType">نوع الخدمة</label>
+    <select id="calcService">
+      <option value="" data-t="chooseOption">اختار الخدمة</option>
+      <option value="mobile">تطبيق الهاتف - 50 DH</option>
+      <option value="website">المواقع الإلكترونية - 35 DH</option>
+      <option value="game">تطبيق الألعاب - 100 DH</option>
+      <option value="store">تطبيق المتاجر - 90 DH</option>
+    </select>
+
+    <div class="result">
+      <span data-t="displayPrice">الثمن المعلن</span>
+      <strong id="calcPrice">0 DH</strong>
+    </div>
+    <p class="note" data-t="extraNote">الثمن للخدمة الأساسية، وقد يتغير حسب الخصائص الإضافية.</p>
+    <a href="#order" class="btn primary" data-t="orderNow">اطلب الآن</a>
+  </div>
+</section>
+
+<section class="section process">
+  <div class="heading">
+    <span class="mini-title">HOW IT WORKS</span>
+    <h2 data-t="howTitle">كيفاش كنخدمو؟</h2>
+  </div>
+
+  <div class="process-grid">
+    <div class="process-card"><span>01</span><div>💡</div><h3 data-t="step1">شرح الفكرة</h3><p data-t="step1Desc">كتشرح لينا المشروع ديالك.</p></div>
+    <div class="process-card"><span>02</span><div>🤝</div><h3 data-t="step2">الاتفاق</h3><p data-t="step2Desc">كنحددو التفاصيل والثمن.</p></div>
+    <div class="process-card"><span>03</span><div>💻</div><h3 data-t="step3">التصميم والبرمجة</h3><p data-t="step3Desc">كنخدمو على المشروع.</p></div>
+    <div class="process-card"><span>04</span><div>🚀</div><h3 data-t="step4">تسليم المشروع</h3><p data-t="step4Desc">كتستلم المشروع المتفق عليه.</p></div>
+  </div>
+</section>
+
+<section class="section why">
+  <div class="heading">
+    <span class="mini-title">WHY CHOOSE US</span>
+    <h2 data-t="whyTitle">علاش تختار OUSSAMA CREAT؟</h2>
+  </div>
+
+  <div class="why-grid">
+    <div>🎨<h3 data-t="why1">تصميم جذاب</h3><p data-t="why1Desc">واجهة منظمة وعصرية.</p></div>
+    <div>💰<h3 data-t="why2">أثمنة واضحة</h3><p data-t="why2Desc">الثمن معروف قبل الاتفاق.</p></div>
+    <div>🤝<h3 data-t="why3">تواصل مباشر</h3><p data-t="why3Desc">نتفاهمو على مشروعك.</p></div>
+    <div>🛠️<h3 data-t="why4">حسب الطلب</h3><p data-t="why4Desc">حسب الخصائص اللي محتاج.</p></div>
+  </div>
+</section>
+
+<section class="section reviews">
+  <div class="heading">
+    <span class="mini-title">CLIENT REVIEWS</span>
+    <h2 data-t="reviewsTitle">آراء الزبناء</h2>
+  </div>
+  <div class="review-box">
+    ⭐⭐⭐⭐⭐
+    <h3 data-t="reviewsComing">آراء العملاء قريباً</h3>
+    <p data-t="reviewsDesc">يمكن إضافة تقييمات حقيقية بعد إنجاز المشاريع.</p>
+  </div>
+</section>
+
+<section class="section faq">
+  <div class="heading">
+    <span class="mini-title">FAQ</span>
+    <h2 data-t="faqTitle">أسئلة شائعة</h2>
+  </div>
+
+  <div class="faq-list">
+    <details>
+      <summary data-t="q1">كيفاش نطلب تطبيق؟</summary>
+      <p data-t="a1">اختار الخدمة وعمر الاستمارة وصيفط الطلب عبر واتساب.</p>
+    </details>
+    <details>
+      <summary data-t="q2">واش الأثمنة ثابتة؟</summary>
+      <p data-t="a2">هذه أثمنة الخدمات الأساسية، والخصائص الإضافية يتم الاتفاق عليها.</p>
+    </details>
+    <details>
+      <summary data-t="q3">شنو طرق الأداء؟</summary>
+      <p data-t="a3">Orange Money أو Cash حسب الاتفاق.</p>
+    </details>
+    <details>
+      <summary data-t="q4">شحال كتحتاج الخدمة؟</summary>
+      <p data-t="a4">المدة كتختلف حسب حجم المشروع والخصائص المطلوبة.</p>
+    </details>
+  </div>
+</section>
+
+<section class="section order-section" id="order">
+  <div class="heading">
+    <span class="mini-title">START YOUR PROJECT</span>
+    <h2 data-t="orderTitle">اطلب مشروعك الآن ❤️</h2>
+    <p data-t="orderDesc">عمر المعلومات وصيفط الطلب مباشرة لواتساب.</p>
   </div>
 
   <form id="orderForm">
+    <label data-t="nameLabel">الاسم الكامل</label>
+    <input id="customerName" type="text" required placeholder="الاسم ديالك">
 
-    <label>الاسم الكامل</label>
-    <input id="name" type="text" placeholder="الاسم ديالك" required>
+    <label data-t="phoneLabel">رقم الهاتف</label>
+    <input id="customerPhone" type="tel" required placeholder="06XXXXXXXX">
 
-    <label>رقم الهاتف</label>
-    <input id="phone" type="tel" placeholder="رقم الهاتف ديالك" required>
-
-    <label>اختار الخدمة</label>
-    <select id="service" required>
+    <label data-t="serviceType">نوع الخدمة</label>
+    <select id="orderService" required>
       <option value="">اختار الخدمة</option>
-      <option value="تطبيق الهاتف">تطبيق الهاتف - 50 DH</option>
-      <option value="المواقع الإلكترونية">المواقع الإلكترونية - 35 DH</option>
-      <option value="تطبيق الألعاب">تطبيق الألعاب - 100 DH</option>
-      <option value="تطبيق المتاجر">تطبيق المتاجر - 90 DH</option>
+      <option value="mobile">تطبيق الهاتف - 50 DH</option>
+      <option value="website">المواقع الإلكترونية - 35 DH</option>
+      <option value="game">تطبيق الألعاب - 100 DH</option>
+      <option value="store">تطبيق المتاجر - 90 DH</option>
     </select>
 
-    <div class="total-box">
-      <span>ثمن الخدمة:</span>
-      <strong id="price">0 DH</strong>
+    <div class="result">
+      <span data-t="displayPrice">الثمن المعلن</span>
+      <strong id="orderPrice">0 DH</strong>
     </div>
 
-    <label>اسم المشروع</label>
+    <label data-t="projectLabel">اسم المشروع</label>
     <input id="projectName" type="text" placeholder="اسم التطبيق أو الموقع">
 
-    <label>شرح الفكرة ديالك</label>
-    <textarea id="details" rows="5" placeholder="شرح لينا شنو بغيتي نصاوبو ليك..." required></textarea>
+    <label data-t="detailsLabel">شرح الفكرة ديالك</label>
+    <textarea id="details" rows="5" required placeholder="شرح لينا شنو بغيتي..."></textarea>
 
-    <label>طريقة الأداء</label>
+    <label data-t="paymentLabel">طريقة الأداء</label>
     <div class="payments">
-      <label class="pay">
+      <label class="payment-card">
         <input type="radio" name="payment" value="Orange Money" required>
         <span>🟠 ORANGE MONEY</span>
       </label>
-      <label class="pay">
+      <label class="payment-card">
         <input type="radio" name="payment" value="Cash">
         <span>💵 CASH</span>
       </label>
     </div>
 
-    <p class="note">الأداء يتم بعد الاتفاق على تفاصيل المشروع وتأكيد الثمن.</p>
-
-    <button class="send" type="submit">📲 أرسل الطلب عبر واتساب</button>
+    <p class="note" data-t="paymentNote">الأداء بعد الاتفاق وتأكيد تفاصيل المشروع.</p>
+    <button class="submit-btn" type="submit" data-t="send">📲 إرسال الطلب عبر واتساب</button>
   </form>
 </section>
 
-<section class="contact">
-  <h2>باغي تصاوب تطبيقك؟ 🚀</h2>
-  <p>تواصل معانا مباشرة</p>
-  <a href="https://wa.me/212779583670" target="_blank">تواصل عبر واتساب</a>
-  <h3>0779583670</h3>
+<section class="contact-section" id="contact">
+  <span class="mini-title">CONTACT US</span>
+  <h2 data-t="contactTitle">عندك فكرة؟ تواصل معنا!</h2>
+  <p data-t="contactDesc">مرحبا بجميع المشاريع والأفكار.</p>
+  <h3 dir="ltr">0779583670</h3>
+  <a href="https://wa.me/212779583670" target="_blank" rel="noopener" class="whatsapp">🟢 WhatsApp</a>
 </section>
 
+</main>
+
 <footer>
-  <h2>OUSSAMA <span>CREAT</span></h2>
-  <p>نحوّل أفكارك إلى مشاريع رقمية ❤️</p>
-  <p>© 2026 OUSSAMA CREAT</p>
+  <a href="#home" class="logo">OUSSAMA <span>CREAT</span></a>
+  <p data-t="footer">نحوّل أفكارك إلى مشاريع رقمية ❤️</p>
+  <p>© 2026 OUSSAMA CREAT - All Rights Reserved</p>
 </footer>
+
+<a href="https://wa.me/212779583670" class="floating-whatsapp" target="_blank" rel="noopener">✆</a>
 
 <script src="script.js"></script>
 </body>
